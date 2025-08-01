@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    overflow: hidden;
+}
+.main{
+    position: absolute;
+    padding:40px 0 0 100px  ;
+    background-color: #fdf2ea;
+    height: 110vh;
+    position: relative;
+}
+.main .row{
+    display: flex;
+}
+.main h1{
+    padding-left: 10px;
+    padding-bottom: 10px;
+    font-family: sans-serif;
+}
+.table{
+    margin-left: 6px;
+    /* background-color: rgb(221, 191, 191); */
+    height: 300px;
+    width: 160px;
+    
+}
+.table img{
+    height: 150px;
+    border-radius: 10px;
+}
+.table .add,.show{
+    position: relative;
+    top: -15px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    margin: auto;
+    padding: 4px ;
+    border: 1px solid rgb(62, 62, 62);
+   width: 100px;
+    justify-content: center;
+}
+.table .add h4{
+    font-size: 14px;
+}
+.table .add h4:hover{
+    cursor: pointer;
+}
+.text p{
+    color: gray;
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+.text h4{
+    font-size: 13px;
+    padding-bottom:10px ;
+}
+.text h3{
+    color: rgb(255, 53, 53);
+    font-size: 15px;
+}
+/* --------------------- */
+
+.cart{
+    position:relative;
+    top: -571px;
+    left: 865px;
+    height:350px;
+    width: 300px;
+    overflow-y: auto;
+    background-color: white;
+    border-radius: 15px;
+    padding:15px;
+   
+}
+.cart h3{
+    color:rgb(255, 111, 111) ;
+}
+.cart button{
+    margin-top: 10px;
+    position:sticky;
+    bottom: 0;
+    left: 30px;
+    padding: 8px 0;
+    width: 250px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(255, 56, 56);
+    color: white;
+}
+.price p{
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+.price span{
+    padding-left: 5px;
+    color: rgb(156, 155, 155);
+}
+.price i{
+    position: absolute;
+    right: 15px;
+    border: 1px solid rgb(166, 166, 166);
+    border-radius: 50%;
+    color: rgb(166, 166, 166);
+    cursor: pointer;
+}
+.price hr{
+    margin-top: 15px;
+}
+.box-shadow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    background-color: #ffff;
+    position:absolute;
+    left: 40%;
+    top: 45%;
+    height: 100px;
+    border-radius: 15px;
+}
+.box-shadow button{
+    border: none;
+    outline: none;
+    padding: 6px 0;
+    background-color: rgb(253, 42, 42);
+    color: white;
+    width: 270px;
+    border-radius: 15px;
+    margin-top: 8px;
+    cursor: pointer;
+}
